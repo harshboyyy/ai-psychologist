@@ -1,0 +1,26 @@
+node_modules
+.env
+planningAndUpdate.js
+.venv
+__pycache__
+
+.venv/Lib/site-packages/__pycache__/six.cpython-312.pyc
+
+# Test reports (generated — do not commit)
+tests/reports/*.txt
+tests/reports/*.json
+server.log
+.claude
+college/
+
+# Local credentials, caches and generated files
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__MACOSX/
+*.log
+.next/
+coverage/
+*.tsbuildinfo
